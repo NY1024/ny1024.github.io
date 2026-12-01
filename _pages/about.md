@@ -53,6 +53,7 @@ I serve as a reviewer for leading conferences and journals, including TPAMI, Neu
 <div class="news-column">
 <h3 class="news-column-title">📄 Papers</h3>
 <ul class="news-list">
+<li>11/2026 One paper accepted by <strong>AAAI 2027</strong>.</li>  
 <li>11/2026 One paper accepted by <strong>Pattern Recognition</strong>.</li>
   <li>11/2026 One paper accepted by <strong>TPAMI</strong>.</li>
 <li>09/2026 One paper accepted by <strong>NeurIPS 2026</strong>.</li>
