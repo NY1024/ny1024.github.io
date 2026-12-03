@@ -32,6 +32,7 @@ I serve as a reviewer for leading conferences and journals, including TPAMI, Neu
 <div class="honor-banner">
   <h3 class="honor-banner-title">🏅 Honors &amp; Awards</h3>
   <ul class="honor-banner-list">
+    <li><span class="news-badge">New</span> 12/2026 Selected for the Shen Yuan Medal (top 0.1%), the highest student honor of BUAA.</li>
     <li><span class="news-badge">New</span> 11/2026 Tencent <a href="https://join.qq.com/qingyun.html" target="_blank">Project Up Program Offer</a>.</li>
     <li>
     <span class="news-badge">New</span> 11/2026 Xiaomi
