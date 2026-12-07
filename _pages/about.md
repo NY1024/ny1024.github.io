@@ -64,7 +64,7 @@ Sincere appreciation to StepFun and Alibaba for their generous research resource
 <h3 class="news-column-title">📄 Papers</h3>
 <ul class="news-list">
 <li>12/2026 One paper accepted by <strong>npj Artificial Intelligence</strong>.</li> 
-<li>12/2026 One paper accepted by <strong>AAAI 2027</strong>.</li>  
+<li>12/2026 Two paper accepted by <strong>AAAI 2027</strong>.</li>  
 <li>11/2026 One paper accepted by <strong>Pattern Recognition</strong>.</li>
   <li>11/2026 One paper accepted by <strong>TPAMI</strong>.</li>
 <li>09/2026 One paper accepted by <strong>NeurIPS 2026</strong>.</li>
