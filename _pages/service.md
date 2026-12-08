@@ -47,6 +47,7 @@ redirect_from:
       <li>IEEE Transactions on Fuzzy Systems</li>
       <li>Transactions on Multimedia Computing Communications and Applications</li>
       <li>IEEE Transactions on Automation Science and Engineering</li>
+      <li>ACM Transactions on Intelligent Systems and Technology</li>
       <li>Empirical Software Engineering</li>
       <li>CyberSecurity</li>
       <li>International Journal of Human-Computer Interaction</li>
