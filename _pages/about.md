@@ -8,18 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student at State Key Laboratory of Complex and Critical Software Environment at the Beihang University (BUAA), advised by Prof. <a href="https://scholar.google.com/citations?user=RwlJNLcAAAAJ&hl=en" target="_blank">Dacheng Tao</a> and Prof. <a href="https://xlliu-beihang.github.io/" target="_blank">Xianglong Liu</a>. I also work closely with Prof. <a href="https://liuaishan.github.io/" target="_blank">Aishan Liu</a>.
-
-Prior to BUAA, I obtained my M.Sc. from the School of Cyber Security, University of Chinese Academy of Sciences. I also served as a research assistant at the State Key Laboratory of Information Security, Institute of Information Engineering, Chinese Academy of Sciences. Before that, I had internship experience at SIP Lab@Sangfor and Security Research Labs@Qihoo 360. I serve as a reviewer for top-tier conferences and journals, including TPAMI, NeurIPS, ICML, ICLR, TIFS, TDSC, CVPR, ACL, AISTATS, COLING, ECCV, and EMNLP.
-
-Sincere appreciation to StepFun and Alibaba for their generous research resource support.
-
-## Contact
-<div class="contact-card">
-  <p><strong>Email:</strong> yingzonghao20[AT]mails[DOT]ucas[DOT]edu[DOT]cn, yingzonghao[AT]buaa[DOT]edu[DOT]cn</p>
-  <p><strong>Address:</strong> No.37 Xueyuan Road, Beijing, China</p>
-</div>
-
+I am a Ph.D. student working on trustworthy AI and cybersecurity. I hold an M.Sc. degree in Cyber Security and have prior research experience in information security and applied cybersecurity research. I have also gained industry research experience through internships at leading security research labs. I serve as a reviewer for top-tier conferences and journals, including TPAMI, NeurIPS, ICML, ICLR, TIFS, TDSC, CVPR, ACL, AISTATS, COLING, ECCV, and EMNLP.
 
 ## Research Interests
 <ul class="research-interests">
@@ -41,21 +30,9 @@ Sincere appreciation to StepFun and Alibaba for their generous research resource
 <div class="honor-banner">
   <h3 class="honor-banner-title">🏅 Honors &amp; Awards</h3>
   <ul class="honor-banner-list">
-    <li><span class="news-badge">New</span> 12/2026 Selected for the Shen Yuan Medal (top 0.1%), the highest student honor of BUAA.</li>
-    <li><span class="news-badge">New</span> 12/2026 Huawei <a href="https://career.huawei.com/cn/young-genius" target="_blank">TopMinds Offer</a>.</li>
-    <li><span class="news-badge">New</span> 12/2026 Kuaishou <a href="https://ir.kuaishou.com/zh-hans/news-releases/news-release-details-193" target="_blank">快Star Offer</a>.</li>
-    <li><span class="news-badge">New</span> 11/2026 Tencent <a href="https://join.qq.com/qingyun.html" target="_blank">Project Up Program Offer</a>.</li>
-    <li>
-    <span class="news-badge">New</span> 11/2026 Xiaomi
-    <a href="https://hr.xiaomi.com/toptalent" target="_blank">Top Talent Program Offer</a>.
-</li>
+
     <li><span class="news-badge">New</span> 10/2026 Selected as a DAAD AINeT Fellow.</li>
-    <li><span class="news-badge">New</span> 10/2026 Awarded the National Scholarship.</li>
-    <li><span class="news-badge">New</span> 10/2026 Selected for the CAST Young Elite Scientists Sponsorship Program for Doctoral Students (中国科协青年科技人才培育工程博士生专项计划).</li>
-    <li><span class="news-badge">New</span> 07/2026 Supported by CIE-Tencent Doctoral Research Incentive Project (混元学者/中国电子学会—腾讯博士生科研激励计划).</li>
-    <li><span class="news-badge">New</span> 06/2026 Supported by Doctoral Student Excellence Research Fund (博士生卓越学术基金).</li>
-    <li><span class="news-badge">New</span> 06/2026 Selected for the Tencent PROJECT UP Talent Program (腾讯青云计划).</li>
-    <li><span class="news-badge">New</span> 05/2026 Selected for the 2026 Tencent Rhino-Bird Research Elite Program (犀牛鸟精英人才计划).</li>
+    <li><span class="news-badge">New</span> 06/2026 Selected for the Tencent PROJECT UP Talent Program.</li>
   </ul>
 </div>
 
