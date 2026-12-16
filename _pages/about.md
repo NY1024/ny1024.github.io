@@ -18,9 +18,7 @@ I am a Ph.D. student working on trustworthy AI and cybersecurity. I hold an M.Sc
 
 
 
-<div class="announcement-box">
-<strong>Announcement:</strong> Expected to graduate in June 2027 and currently on the job market, with an interest in exploring opportunities in both academia and industry. Inquiries about suitable openings and potential collaborations are warmly welcome!
-</div>
+
 
 
 
